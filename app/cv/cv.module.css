@@ -1,0 +1,228 @@
+/* The CV page. On screen it is a sheet of paper on the site's dark background;
+   printed (or saved as a PDF) only the sheet is left. */
+
+.screen {
+  min-height: 100vh;
+  padding: clamp(1rem, 4vw, 3rem) clamp(0.75rem, 4vw, 2rem) 4rem;
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  max-width: 210mm;
+  margin: 0 auto 1.25rem;
+}
+
+.sheet {
+  position: relative;
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: clamp(1.5rem, 6vw, 15mm);
+  overflow: hidden;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 50px 120px -50px rgba(96, 165, 250, 0.55);
+  color: #171a26;
+  color-scheme: light;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* The one touch of the site's colour: a thin band along the top edge. */
+.sheet::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 5px;
+  background: linear-gradient(100deg, #7c5cf0 0%, #3b82f6 48%, #0ea5c4 100%);
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+.sheet a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #b9bfd0;
+  text-underline-offset: 0.18em;
+}
+
+.sheet a:hover {
+  text-decoration-color: currentColor;
+}
+
+.sheet ::selection {
+  background: #d9d2fb;
+  color: #171a26;
+}
+
+.name {
+  font-size: 2.5em;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.role {
+  margin-top: 0.3em;
+  color: #4a5065;
+  font-size: 1.15em;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2em 1.4em;
+  margin-top: 0.8em;
+  font-size: 0.94em;
+}
+
+/* Room for a finger on screen; on paper the links sit on one tight line. */
+@media screen {
+  .contact a {
+    display: inline-block;
+    padding-block: 0.3em;
+  }
+}
+
+.block {
+  margin-top: 1.5em;
+}
+
+.block h2 {
+  margin-bottom: 0.6em;
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid #d8dce8;
+  color: #4b3fc4;
+  font-size: 1.05em;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.job + .job {
+  margin-top: 1em;
+}
+
+/* Keep a role's heading and its bullets on the same page. */
+.job,
+.block h2 {
+  break-inside: avoid;
+  break-after: avoid-page;
+}
+
+.job {
+  break-after: auto;
+}
+
+.jobHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 1.5em;
+}
+
+.jobHead h3 {
+  font-size: 1em;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.company {
+  font-weight: 500;
+}
+
+.when {
+  color: #4a5065;
+  font-size: 0.94em;
+  white-space: nowrap;
+}
+
+.terms {
+  color: #4a5065;
+  font-size: 0.94em;
+}
+
+.job ul {
+  margin-top: 0.35em;
+  padding-left: 1.15em;
+  list-style: disc;
+}
+
+.job li {
+  padding-left: 0.15em;
+}
+
+.job li::marker {
+  color: #8a90a6;
+}
+
+.skills div {
+  display: grid;
+  grid-template-columns: 8.5em 1fr;
+  gap: 0 1em;
+}
+
+.skills div + div {
+  margin-top: 0.3em;
+}
+
+.skills dt {
+  font-weight: 700;
+}
+
+.school + .school {
+  margin-top: 0.6em;
+}
+
+@media (max-width: 30rem) {
+  .skills div {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  .screen {
+    min-height: 0;
+    padding: 0;
+  }
+
+  .bar {
+    display: none;
+  }
+
+  .sheet {
+    max-width: none;
+    padding: 5mm 0 0;
+    border-radius: 0;
+    box-shadow: none;
+    font-size: 9.3pt;
+    line-height: 1.38;
+  }
+
+  .sheet a {
+    text-decoration: none;
+  }
+
+  /* Tightened so the whole CV fits on one A4 page. */
+  .block {
+    margin-top: 1.05em;
+  }
+
+  .block h2 {
+    margin-bottom: 0.45em;
+  }
+
+  .job + .job {
+    margin-top: 0.7em;
+  }
+}
+
+@page {
+  size: A4;
+  margin: 11mm 14mm 12mm;
+}
