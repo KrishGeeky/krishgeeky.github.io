@@ -19,7 +19,7 @@ export const hero = {
   // The last word is where the first bug gets planted, so it is kept apart.
   taglineStart: 'I break software so your users',
   taglineEnd: 'can’t.',
-  lede: ‘I’ve led QA across Android, iOS, web and internal tools, and I build with React and Node. Right now I handle quality assurance and pentesting for the Sprive app.’,
+  lede: 'I’ve led QA across Android, iOS, web and internal tools, and I build with React and Node. Right now I handle quality assurance and pentesting for the Sprive app.',
 }
 
 /** What the test run in the hero prints, line by line. */
@@ -33,8 +33,8 @@ export const heroRun = [
 
 export const about = {
   paragraphs: [
-    ‘I’m a software engineer specializing in quality assurance and full-stack development. I started from scratch building frontend at OneBharat and picked up QA there, led quality assurance as the founding QA engineer at Praavi, and set up web view and mobile QA at Jivi AI. Now I’m the QA engineer at Sprive, the app that helps UK homeowners pay off their mortgage faster.’,
-    ‘I own the flows that can’t fail, the ones where real money moves, and I use AI every day to write test cases, chase edge cases and debug faster. I like code, and I like finding out exactly why something broke.’,
+    'I’m a software engineer specializing in quality assurance and full-stack development. I started from scratch building frontend at OneBharat and picked up QA there, led quality assurance as the founding QA engineer at Praavi, and set up web view and mobile QA at Jivi AI. Now I’m the QA engineer at Sprive, the app that helps UK homeowners pay off their mortgage faster.',
+    'I own the flows that can’t fail, the ones where real money moves, and I use AI every day to write test cases, chase edge cases and debug faster. I like code, and I like finding out exactly why something broke.',
   ],
   /** The big number in the About grid. The second bug gets planted on it. */
   platforms: { count: 4, label: 'platforms covered', names: ['Android', 'iOS', 'Web', 'WebView'] },
@@ -350,13 +350,13 @@ export const bugById = Object.fromEntries(bugs.map((bug) => [bug.id, bug])) as R
 /**
  * A sample bug report, written about the first bug the hunt plants on this
  * page, so a reader can reproduce it. The ticket number, severity and place
- * come from that bug's entry above.
+ * come from that bug’s entry above.
  */
 export const report = {
   bug: 'apos' as BugId,
-  title: 'The tagline ends in “can&apos;t.” instead of “can’t.”',
+  title: 'The tagline ends in "can&apos;t." instead of "can’t."',
   environment: 'Every browser and screen size',
-  steps: ['Open the home page.', 'Press “Plant the bugs”.', 'Read the last word of the tagline under my name.'],
+  steps: ['Open the home page.', 'Press "Plant the bugs".', 'Read the last word of the tagline under my name.'],
   actual: { text: 'can&apos;t.', note: 'The apostrophe shows up as raw HTML code.' },
   expected: { note: 'The tagline ends with a normal apostrophe.' },
   notes: [
