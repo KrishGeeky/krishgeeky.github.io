@@ -15,11 +15,11 @@ export const person = {
 
 export const hero = {
   /** Typed out one after another under the name. */
-  roles: ['QA lead', 'Software engineer', 'AI-first tester', 'Bug hunter'],
+  roles: ['Quality Assurance Engineer', 'Software engineer', 'AI-first QAE', 'Bug hunter'],
   // The last word is where the first bug gets planted, so it is kept apart.
   taglineStart: 'I break software so your users',
   taglineEnd: 'can’t.',
-  lede: 'I’ve led QA across Android, iOS, web and internal tools, and I build with React and Node. Right now I test and pentest the Sprive app.',
+  lede: ‘I’ve led QA across Android, iOS, web and internal tools, and I build with React and Node. Right now I handle quality assurance and pentesting for the Sprive app.’,
 }
 
 /** What the test run in the hero prints, line by line. */
@@ -33,12 +33,12 @@ export const heroRun = [
 
 export const about = {
   paragraphs: [
-    'I’m a software engineer specializing in quality assurance and full-stack development. I started from scratch building frontend at OneBharat and picked up testing there, led QA as the founding QA engineer at Praavi, and set up web view and mobile testing at Jivi AI. Now I test Sprive, the app that helps UK homeowners pay off their mortgage faster.',
-    'I test the flows that can’t fail, the ones where real money moves, and I use AI every day to write test cases, chase edge cases and debug faster. I like code, and I like finding out exactly why something broke.',
+    ‘I’m a software engineer specializing in quality assurance and full-stack development. I started from scratch building frontend at OneBharat and picked up QA there, led quality assurance as the founding QA engineer at Praavi, and set up web view and mobile QA at Jivi AI. Now I’m the QA engineer at Sprive, the app that helps UK homeowners pay off their mortgage faster.’,
+    ‘I own the flows that can’t fail, the ones where real money moves, and I use AI every day to write test cases, chase edge cases and debug faster. I like code, and I like finding out exactly why something broke.’,
   ],
   /** The big number in the About grid. The second bug gets planted on it. */
   platforms: { count: 4, label: 'platforms covered', names: ['Android', 'iOS', 'Web', 'WebView'] },
-  currentRole: { title: 'QA engineer', company: 'Sprive' },
+  currentRole: { title: 'Quality Assurance Engineer', company: 'Sprive' },
   owns: { title: 'The flows that can’t fail', detail: 'Payments, payouts and cashback, tested end to end.' },
   buildsWith: ['React', 'Next.js', 'Node.js', 'Express'],
 }
@@ -47,7 +47,7 @@ export const about = {
 export const cv = {
   file: publicPath('/Sai-Krishna-CV.pdf'),
   summary:
-    'Software engineer specializing in quality assurance and full-stack development. I have led QA across Android, iOS, web and internal tools, I test the flows where real money moves, and I build with React and Node.',
+    'Software engineer specializing in quality assurance and full-stack development. I have led QA across Android, iOS, web and internal tools, I own the flows where real money moves, and I build with React and Node.',
 }
 
 export type Release = {
@@ -65,10 +65,10 @@ export const releases: Release[] = [
   {
     version: '4.0',
     company: 'Sprive',
-    role: 'QA engineer',
+    role: 'Quality Assurance Engineer',
     period: 'Current role',
     summary:
-      'Testing the Sprive app for bugs and security holes. It helps UK homeowners pay off their mortgage faster through overpayments and shopping cashback.',
+      'Ensuring quality and security of the Sprive app. It helps UK homeowners pay off their mortgage faster through overpayments and shopping cashback.',
     changes: [
       'Test each sprint’s features on iOS and Android before they ship',
       'Run penetration tests on the app, looking for security holes',

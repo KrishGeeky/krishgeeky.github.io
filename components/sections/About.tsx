@@ -9,7 +9,7 @@ export function About() {
   const words = lead.split(' ')
 
   return (
-    <Section id="about" title="About me." dim="A tester who also writes the code.">
+    <Section id="about" title="About me." dim="A QA engineer who also writes the code.">
       <div className="grid gap-4 lg:grid-cols-6">
         <article className="card lg:col-span-4 lg:row-span-2" data-reveal data-inspect="article.card">
           {/* Each word brightens as the paragraph is scrolled through (see Effects). */}

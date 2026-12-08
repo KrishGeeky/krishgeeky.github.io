@@ -9,7 +9,7 @@ const display = Space_Grotesk({ subsets: ['latin'], variable: '--font-display', 
 const body = DM_Sans({ subsets: ['latin'], variable: '--font-body', display: 'swap' })
 const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono', display: 'swap' })
 
-const title = 'Sai Krishna, software engineer and QA lead'
+const title = 'Sai Krishna, software engineer and Quality Assurance Engineer'
 const description =
   'Software engineer who has led QA across Android, iOS and web, and builds with React and Node. I break software so your users can’t.'
 
