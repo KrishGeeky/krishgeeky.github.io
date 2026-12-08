@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "cv": "next build && node scripts/make-cv.mjs"
+    "cv": "next build && node scripts/make-cv.mjs",
+    "pages": "node scripts/publish-pages.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.89.0",

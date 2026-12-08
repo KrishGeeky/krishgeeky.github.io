@@ -14,8 +14,10 @@ const description =
   'Software engineer who has led QA across Android, iOS and web, and builds with React and Node. I break software so your users can’t.'
 
 // Icons and the link preview pictures are the image files next to this one.
+// Their addresses already carry the folder the site is served from, so the base
+// is only the domain, and the page's own address is given in full.
 export const metadata: Metadata = {
-  ...(siteUrl ? { metadataBase: new URL(siteUrl), alternates: { canonical: '/' } } : {}),
+  ...(siteUrl ? { metadataBase: new URL(new URL(siteUrl).origin), alternates: { canonical: `${siteUrl}/` } } : {}),
   title,
   description,
   authors: [{ name: person.name }],

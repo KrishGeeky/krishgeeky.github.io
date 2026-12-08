@@ -47,13 +47,26 @@ hosted anywhere that serves files (Vercel, Netlify, GitHub Pages).
 
 ## Publish it
 
-The repository is connected to Vercel: pushing to `main` publishes the site, and
-any other branch gets its own preview address.
+The site is published in two places, and both are free.
+
+**GitHub Pages** serves it at https://krishgeeky.github.io/Portfolio/. To put
+the current code there:
+
+```bash
+yarn pages
+```
+
+That builds the site for the Pages address and replaces the `gh-pages` branch
+with the result. The change shows up within a minute or two.
+
+**Vercel** is connected to the repository: pushing to `main` publishes the site
+there, and any other branch gets its own preview address.
 
 Link previews (the card that shows when the address is pasted into LinkedIn,
-Slack or WhatsApp) need the site's full address. On Vercel it is worked out from
-the project's production domain, so there is nothing to set. Anywhere else, or
-to use a custom domain, set it yourself:
+Slack or WhatsApp) need the site's full address. `yarn pages` sets it for GitHub
+Pages, and on Vercel it is worked out from the project's production domain, so
+there is nothing to set on either. Anywhere else, or to use a custom domain, set
+it yourself:
 
 ```bash
 NEXT_PUBLIC_SITE_URL=https://your-address.example yarn build
@@ -119,6 +132,7 @@ lib/
   palette.ts          opens the command menu from anywhere
 scripts/
   make-cv.mjs         prints /cv to the PDF (run by `yarn cv`)
+  publish-pages.mjs   builds for GitHub Pages and publishes it (run by `yarn pages`)
 ```
 
 ## Motion and accessibility

@@ -3,6 +3,8 @@
  * Edit the text here and the page updates; no component needs touching.
  */
 
+import { publicPath } from '@/lib/site'
+
 export const person = {
   name: 'Sai Krishna',
   role: 'Software engineer, web and QA',
@@ -43,7 +45,7 @@ export const about = {
 
 /** The CV at /cv. `yarn cv` prints that page to the PDF named here. */
 export const cv = {
-  file: '/Sai-Krishna-CV.pdf',
+  file: publicPath('/Sai-Krishna-CV.pdf'),
   summary:
     'Software engineer specializing in quality assurance and full-stack development. I have led QA across Android, iOS, web and internal tools, I test the flows where real money moves, and I build with React and Node.',
 }
